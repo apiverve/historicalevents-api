@@ -35,6 +35,9 @@ namespace APIVerve.API.HistoricalEvents
         [JsonProperty("count")]
         public long? Count { get; set; }
 
+        [JsonProperty("totalCount")]
+        public long? TotalCount { get; set; }
+
         [JsonProperty("filteredOn")]
         public string[] FilteredOn { get; set; }
 
@@ -51,7 +54,7 @@ namespace APIVerve.API.HistoricalEvents
         public string Month { get; set; }
 
         [JsonProperty("day")]
-        public string Day { get; set; }
+        public long? Day { get; set; }
 
         [JsonProperty("date")]
         public string Date { get; set; }
@@ -64,6 +67,9 @@ namespace APIVerve.API.HistoricalEvents
 
         [JsonProperty("granularity")]
         public string Granularity { get; set; }
+
+        [JsonProperty("datePrecision")]
+        public string DatePrecision { get; set; }
     }
 
     public partial class Premium
