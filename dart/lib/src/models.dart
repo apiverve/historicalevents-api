@@ -57,17 +57,20 @@ class PremiumInfo {
 
 class HistoricaleventsData {
   num? count;
+  num? totalCount;
   List<String>? filteredOn;
   List<HistoricaleventsDataEventsItem>? events;
 
   HistoricaleventsData({
     this.count,
+    this.totalCount,
     this.filteredOn,
     this.events,
   });
 
   factory HistoricaleventsData.fromJson(Map<String, dynamic> json) => HistoricaleventsData(
       count: json['count'],
+      totalCount: json['totalCount'],
       filteredOn: (json['filteredOn'] as List?)?.cast<String>(),
       events: (json['events'] as List?)?.map((e) => HistoricaleventsDataEventsItem.fromJson(e)).toList(),
     );
@@ -81,6 +84,7 @@ class HistoricaleventsDataEventsItem {
   String? event;
   String? range;
   String? granularity;
+  String? datePrecision;
 
   HistoricaleventsDataEventsItem({
     this.year,
@@ -90,6 +94,7 @@ class HistoricaleventsDataEventsItem {
     this.event,
     this.range,
     this.granularity,
+    this.datePrecision,
   });
 
   factory HistoricaleventsDataEventsItem.fromJson(Map<String, dynamic> json) => HistoricaleventsDataEventsItem(
@@ -100,6 +105,7 @@ class HistoricaleventsDataEventsItem {
       event: json['event'],
       range: json['range'],
       granularity: json['granularity'],
+      datePrecision: json['datePrecision'],
     );
 }
 
