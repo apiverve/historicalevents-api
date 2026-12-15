@@ -26,18 +26,20 @@ declare module '@apiverve/historicalevents' {
 
   interface HistoricalEventsData {
       count:      number | null;
+      totalCount: number | null;
       filteredOn: (null | string)[];
       events:     Event[];
   }
   
   interface Event {
-      year:        null | string;
-      month:       null | string;
-      day:         null | string;
-      date:        null | string;
-      event:       null | string;
-      range:       null | string;
-      granularity: null | string;
+      year:          null | string;
+      month:         null | string;
+      day:           null | string;
+      date:          null | string;
+      event:         null | string;
+      range:         null | string;
+      granularity:   null | string;
+      datePrecision: null | string;
   }
 
   export default class historicaleventsWrapper {
